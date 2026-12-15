@@ -1,0 +1,103 @@
+<% layout("/layouts/boilerplate") %>
+<body>
+  <div class="row mt-3">
+    <div class="col-8 offset-2">
+      <!-- offset means left se space dena -->
+
+      <h3>Create a New Listing</h3>
+      <form
+        method="POST"
+        action="/listings"
+        novalidate
+        class="needs-validation"
+        enctype="multipart/form-data"
+      >
+        <div class="mb-3">
+          <label for="title" class="form-label">Enter Title</label>
+          <input
+            name="listing[title]"
+            placeholder="enter title"
+            type="text"
+            class="form-control"
+            required
+          />
+          <!--  here listing is our object   title is key  -->
+          <div class="valid-feedback">Title looks good!</div>
+        </div>
+
+        <div class="mb-3">
+          <label for="description " class="form-label"> Description</label>
+          <textarea
+            name="listing[description]"
+            placeholder="enter description"
+            class="form-control"
+            required
+          ></textarea>
+          <!--  here listing is our object   description is key  -->
+          <div class="invalid-feedback">Please enter a short description</div>
+        </div>
+
+       
+
+
+        
+        <div class="mb-3">
+          <label for="image" class="form-label"> Upload Listing Image </label>
+          <input
+            name="listing[image]"
+          
+            type="file"
+            class="form-control"
+            required
+          />
+          <!--  here listing is our object   image is key  -->
+        </div>
+
+        <div class="row">
+          <div class="mb-3 col-md-4">
+            <!--  col-md-4 means   col=4 for medium and  greater than medium size of screen -->
+            <label for="price" class="form-label">Price</label>
+            <input
+              name="listing[price]"
+              placeholder="enter  price"
+              class="form-control"
+              required
+            />
+            <!--  here listing is our object   price is key  -->
+            <div class="invalid-feedback">price should be valid</div>
+          </div>
+
+          <div class="mb-3 col-md-8">
+            <!--  col-md-8 means   col=8 for medium and  greater than medium size of screen -->
+            <label for="country" class="form-label">Country</label>
+            <input
+              name="listing[country]"
+              placeholder="enter country"
+              type="text"
+              class="form-control"
+              required
+            />
+            <!--  here listing is our object   country is key  -->
+            <div class="invalid-feedback">country name should be valid</div>
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <label for="location" class="form-label">Location</label>
+          <input
+            name="listing[location]"
+            placeholder="enter location"
+            type="text"
+            class="form-control"
+            required
+          />
+          <!--  here listing is our object   location is key  -->
+          <div class="invalid-feedback">location name should be valid</div>
+        </div>
+
+        <button class="btn btn-dark add-btn mt-3">Add</button>
+        <br /><br />
+      </form>
+    </div>
+  </div>
+</body>
